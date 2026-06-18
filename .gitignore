@@ -1,0 +1,8 @@
+data/input/*
+data/output/*
+debug/
+logs/
+__pycache__/
+*.pyc
+VARIABLES.md
+TABLES.md
